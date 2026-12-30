@@ -11,6 +11,8 @@
   :root{
     --cream:#FBF6EA;
     --cream-2:#F3ECDC;
+    --on-dark:#FBF6EA;
+    --heading:#173C31;
     --ink:#1C2620;
     --ink-soft:#4B564D;
     --emerald:#173C31;
@@ -37,6 +39,7 @@
       --emerald:#0D241D;
       --emerald-2:#081813;
       --emerald-tint:#122820;
+      --heading:#CFE6DB;
       --line:rgba(241,238,226,0.14);
     }
   }
@@ -48,6 +51,7 @@
     --emerald:#0D241D;
     --emerald-2:#081813;
     --emerald-tint:#122820;
+    --heading:#CFE6DB;
     --line:rgba(241,238,226,0.14);
   }
   *{margin:0;padding:0;box-sizing:border-box;}
@@ -94,10 +98,10 @@
   .brand-sub{font-size:.68rem;color:var(--ink-soft);letter-spacing:.03em;}
   nav.links{display:flex;gap:26px;font-size:.92rem;}
   nav.links a{color:var(--ink-soft);transition:color .15s;}
-  nav.links a:hover{color:var(--emerald);}
+  nav.links a:hover{color:var(--heading);}
   :root[data-theme="dark"] nav.links a:hover, @media (prefers-color-scheme: dark){nav.links a:hover{color:var(--gold-soft);}}
   .call-btn{
-    background:var(--emerald);color:var(--cream);
+    background:var(--emerald);color:var(--on-dark);
     padding:10px 18px;border-radius:10px;font-size:.88rem;font-weight:600;
     white-space:nowrap;
   }
@@ -110,7 +114,7 @@
   /* ---------- hero ---------- */
   .hero{
     background:var(--emerald);
-    color:var(--cream);
+    color:var(--on-dark);
     position:relative;
     overflow:hidden;
     border-bottom:6px solid var(--gold);
@@ -158,9 +162,9 @@
     display:inline-flex;align-items:center;gap:8px;
   }
   .btn-primary{background:var(--gold);color:var(--emerald-2);}
-  .btn-ghost{border:1px solid var(--line-on-dark);color:var(--cream);}
+  .btn-ghost{border:1px solid var(--line-on-dark);color:var(--on-dark);}
   .hero-meta{margin-top:34px;font-size:.85rem;color:rgba(251,246,234,0.65);}
-  .hero-meta strong{color:var(--cream);}
+  .hero-meta strong{color:var(--on-dark);}
 
   .hero-art{position:relative;}
   .arch-frame{
@@ -179,7 +183,7 @@
   .kicker{
     font-family:var(--font-display);
     font-style:italic;
-    color:var(--emerald);
+    color:var(--heading);
     font-size:1.02rem;
     margin-bottom:10px;
   }
@@ -210,7 +214,7 @@
     background:var(--emerald-tint);
   }
   .stat .num{
-    font-family:var(--font-display);font-size:1.9rem;font-weight:700;color:var(--emerald);
+    font-family:var(--font-display);font-size:1.9rem;font-weight:700;color:var(--heading);
   }
   :root[data-theme="dark"] .stat .num,
   @media (prefers-color-scheme: dark){.stat .num{color:var(--gold-soft);}}
@@ -232,14 +236,14 @@
     width:12px;height:12px;border-radius:50%;
     background:var(--gold);border:2px solid var(--cream-2);
   }
-  .path-age{font-size:.8rem;color:var(--emerald);font-weight:600;letter-spacing:.02em;}
+  .path-age{font-size:.8rem;color:var(--heading);font-weight:600;letter-spacing:.02em;}
   :root[data-theme="dark"] .path-age,
   @media (prefers-color-scheme: dark){.path-age{color:var(--gold-soft);}}
   .path-title{font-family:var(--font-display);font-size:1.28rem;font-weight:700;margin-top:4px;}
   .path-desc{color:var(--ink-soft);font-size:.95rem;margin-top:6px;max-width:56ch;}
 
   /* ---------- why us ---------- */
-  .why{background:var(--emerald);color:var(--cream);position:relative;overflow:hidden;}
+  .why{background:var(--emerald);color:var(--on-dark);position:relative;overflow:hidden;}
   .why::before{
     content:"";position:absolute;inset:0;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23C9A227' stroke-width='0.8' opacity='0.1'%3E%3Cpath d='M60 8 L74 44 L112 44 L82 66 L94 104 L60 80 L26 104 L38 66 L8 44 L46 44 Z'/%3E%3C/g%3E%3C/svg%3E");
@@ -265,7 +269,7 @@
 
   /* ---------- testimonials ---------- */
   .rating-row{display:flex;align-items:center;gap:14px;margin-bottom:36px;flex-wrap:wrap;}
-  .rating-score{font-family:var(--font-display);font-size:2.6rem;font-weight:700;color:var(--emerald);}
+  .rating-score{font-family:var(--font-display);font-size:2.6rem;font-weight:700;color:var(--heading);}
   :root[data-theme="dark"] .rating-score,
   @media (prefers-color-scheme: dark){.rating-score{color:var(--gold-soft);}}
   .stars{color:var(--gold);font-size:1.1rem;letter-spacing:2px;}
@@ -290,7 +294,7 @@
   }
   @media(max-width:820px){.visit{grid-template-columns:1fr;}}
   .visit-info{padding:44px 40px;background:var(--cream-2);}
-  .visit-cta{padding:44px 40px;background:var(--emerald);color:var(--cream);position:relative;overflow:hidden;}
+  .visit-cta{padding:44px 40px;background:var(--emerald);color:var(--on-dark);position:relative;overflow:hidden;}
   .visit-cta::before{
     content:"";position:absolute;inset:0;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Cg fill='none' stroke='%23C9A227' stroke-width='0.7' opacity='0.16'%3E%3Cpath d='M50 6 L61 37 L94 37 L68 55 L78 87 L50 68 L22 87 L32 55 L6 37 L39 37 Z'/%3E%3C/g%3E%3C/svg%3E");
@@ -298,7 +302,7 @@
   }
   .info-row{display:flex;gap:14px;margin-bottom:22px;align-items:flex-start;}
   .info-row:last-child{margin-bottom:0;}
-  .info-ic{width:20px;height:20px;flex:none;margin-top:3px;color:var(--emerald);}
+  .info-ic{width:20px;height:20px;flex:none;margin-top:3px;color:var(--heading);}
   :root[data-theme="dark"] .info-ic,
   @media (prefers-color-scheme: dark){.info-ic{color:var(--gold-soft);}}
   .info-label{font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:3px;}
@@ -310,7 +314,7 @@
   /* ---------- footer ---------- */
   footer{background:var(--emerald-2);color:rgba(251,246,234,0.7);padding:44px 0 calc(30px + env(safe-area-inset-bottom,0px));}
   .foot-row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;font-size:.85rem;}
-  .foot-brand{font-family:var(--font-display);color:var(--cream);font-size:1.05rem;margin-bottom:6px;}
+  .foot-brand{font-family:var(--font-display);color:var(--on-dark);font-size:1.05rem;margin-bottom:6px;}
   .foot-note{margin-top:26px;padding-top:22px;border-top:1px solid rgba(251,246,234,0.12);font-size:.76rem;color:rgba(251,246,234,0.45);line-height:1.6;}
 </style>
 </head>
